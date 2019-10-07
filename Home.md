@@ -10,7 +10,7 @@ Welcome to the Silver Kisses wiki!
 
 **Calendar**
 
-**[Product Backlog](https://docs.google.com/spreadsheets/d/1w4gs__Chd7B4XJBnA-Y74bsriB6p-u5RRluio7PIY0U/edit#gid=0)**
+[Product Backlog](https://docs.google.com/spreadsheets/d/1w4gs__Chd7B4XJBnA-Y74bsriB6p-u5RRluio7PIY0U/edit#gid=0)
 
 **Architecture & Design**
 
