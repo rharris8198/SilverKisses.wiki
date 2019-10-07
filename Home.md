@@ -1,4 +1,4 @@
-Welcome to the cs389f2019team1 wiki!
+Welcome to the Silver Kisses wiki!
 
 **App name**
 
@@ -22,13 +22,15 @@ Welcome to the cs389f2019team1 wiki!
 * Scrums
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
+
 **Sprint 2**
 
 * Sprint planning
 * Scrums
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
-* Sprint 3
+
+** Sprint 3**
 
 * Sprint planning
 * Scrums
