@@ -30,7 +30,7 @@ Welcome to the Silver Kisses wiki!
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
 
-** Sprint 3**
+**Sprint 3**
 
 * Sprint planning
 * Scrums
