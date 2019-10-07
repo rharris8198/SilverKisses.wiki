@@ -18,7 +18,7 @@ Welcome to the Silver Kisses wiki!
 
 **Sprint 1**
 
-**Sprint planning**
+* Sprint planning
 * Scrums
 * Sprint demo - video and apk (or equivalent)
 * Spring retrospective
