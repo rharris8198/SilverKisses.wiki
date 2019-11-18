@@ -15,6 +15,9 @@ PaceUrself is a virtual workout assistant. The app maps the route that the user 
 ## Product Backlog
 [Product Backlog](https://docs.google.com/spreadsheets/d/1w4gs__Chd7B4XJBnA-Y74bsriB6p-u5RRluio7PIY0U/edit#gid=0)
 
+## Sprint Retrospectives
+Links to sprint retrospectives will be added once we set them up in Google Docs.
+
 ## Tools
 * Slack
 * Google Docs, Sheets
