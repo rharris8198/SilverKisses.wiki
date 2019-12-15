@@ -16,7 +16,7 @@ PaceUrself is a virtual workout assistant. The app maps the route that the user 
 [Product Backlog](https://docs.google.com/spreadsheets/d/1w4gs__Chd7B4XJBnA-Y74bsriB6p-u5RRluio7PIY0U/edit#gid=0)
 
 ## Software Requirements Specification Document
-[Software Requirements Specification Document](https://docs.google.com/document/d/1ySEkS7o3bsox5tOg7P_I8hf-NoxMCoES8-U-MgwlJ2Q/edit#heading=h.vxvfpu7543lq)
+[Software Requirements Specification Document](https://docs.google.com/document/d/1ySEkS7o3bsox5tOg7P_I8hf-NoxMCoES8-U-MgwlJ2Q/edit)
 
 ## Sprint Retrospectives
 Links to sprint retrospectives will be added once we set them up in Google Docs.
