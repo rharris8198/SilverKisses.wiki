@@ -21,6 +21,7 @@ PaceUrself is a virtual workout assistant. The app maps the route that the user 
 ## Sprint Retrospectives
 Links to sprint retrospectives:
 [Sprint 1 Retrospective](https://docs.google.com/document/d/1B9Q8p3HFc6xgY2dl6L-_UYu3aRfLqkz_qfZl0aIFNhA/edit)
+
 [Sprint 2 Retrospective](https://docs.google.com/document/d/1VPSbKBJ5KJqITsw2qvQ6wjSY9Xt7ebheDnGLCKlx8t4/edit)
 
 ## Project Presentation
